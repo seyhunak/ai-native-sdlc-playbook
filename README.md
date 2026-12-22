@@ -20,15 +20,14 @@ Agents have made code cheap to write. They have not made it cheap to know whethe
 
 Work moves through agents by default and stops at four gates, where a person accepts or rejects evidence.
 
-```mermaid
-flowchart LR
-  I[Intent] --> S[Spec] --> G1{G1<br>Criteria}
-  G1 --> P[Plan] --> G2{G2<br>Plan}
-  G2 --> B[Build] --> V[Verify] --> G3{G3<br>Change}
-  G3 --> R[Release] --> G4{G4<br>Release}
-  G4 --> O[Operate]
-  O -. incidents become tests .-> I
-```
+| Gate | After | The person decides |
+|---|---|---|
+| **G1** | Spec | Do the criteria describe the right behavior? |
+| **G2** | Plan | Does the approach fit the architecture? |
+| **G3** | Verify | Is this change acceptable, given the evidence? |
+| **G4** | Release staging | Is it safe to continue the rollout? |
+
+After release, incidents become new tests and lessons update the context that agents work from.
 
 How strict each gate is depends on the risk tier, which is set before work starts.
 
