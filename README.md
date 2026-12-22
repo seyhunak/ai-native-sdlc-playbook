@@ -10,11 +10,11 @@
 [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 [![Co-authored by Claude Opus 5.6](https://img.shields.io/badge/Co--authored_by-Claude_Opus_5.6-D97757?logo=anthropic&logoColor=white)](https://github.com/seyhunak/ai-native-sdlc-playbook/commits/main)
 
-A practical guide to running software delivery when agents do most of the execution and people own the decisions. It comes as a 17-page PDF and a 19-slide deck you can edit and present.
+A practical guide to running software delivery when agents do most of the execution and people own the decisions. It comes as a 17-page PDF, a 19-slide deck you can edit and present, and a 75-second GIF of the slides.
 
-**[Read the playbook (PDF)](AI-native-SDLC-playbook.pdf)** · **[Download the slide deck (PPTX)](https://github.com/seyhunak/ai-native-sdlc-playbook/raw/main/AI-native-SDLC-playbook.pptx)**
+**[Read the playbook (PDF)](AI-native-SDLC-playbook.pdf)** · **[Download the slide deck (PPTX)](https://github.com/seyhunak/ai-native-sdlc-playbook/raw/main/AI-native-SDLC-playbook.pptx)** · **[Open the animated version (GIF)](AI-native-SDLC-playbook.gif)**
 
-![Four slides from the deck: the cover, the lifecycle with four human gates, the risk-tier decision tree and the 90-day plan](assets/deck-preview.png)
+![Animated preview of all 19 slides, from the five rules through the evidence, operating model, risk tiers and 90-day plan](AI-native-SDLC-playbook.gif)
 
 ## The idea
 
