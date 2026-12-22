@@ -68,14 +68,30 @@ How strict each gate is depends on the risk tier, which is set before work start
 
 The deck has speaker notes on every slide. Its charts, tables and diagrams are native objects, and its colors come from the theme, so you can rebrand it in PowerPoint.
 
-## About the evidence
+## Sources
 
-The playbook cites Google's DORA research, the Stack Overflow developer survey, METR, Faros AI and Veracode. Full links are on the last page of the PDF.
+The playbook uses these published sources as references. The PDF cites all eight, and the slide deck cites the six from Faros AI, METR and Veracode.
 
-- Faros AI and Veracode sell products related to their findings. Their figures come from public summaries, not the full reports.
-- The Stack Overflow figures come from press coverage of the survey.
+| Source | What it is |
+|---|---|
+| [Google, 2025 DORA report announcement](https://blog.google/technology/developers/dora-report-2025/) | Survey of nearly 5,000 professionals |
+| [The Register on the Stack Overflow 2026 survey](https://www.theregister.com/a/5301662) | Press coverage, not the survey itself |
+| [Faros AI, The Acceleration Whiplash, 2026](https://www.faros.ai/research/ai-acceleration-whiplash) | Vendor telemetry, from the public page |
+| [Faros AI, The Speed Trap: 8 takeaways, September 2026](https://www.faros.ai/blog/ai-speed-trap-takeaways) | Vendor telemetry, from the public summary |
+| [METR, early-2025 randomized trial](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/) | 16 developers, 246 tasks |
+| [METR, February 2026 update](https://metr.org/blog/2026-02-24-uplift-update/) | 57 developers |
+| [Veracode, Spring 2026 GenAI code security update](https://www.veracode.com/blog/spring-2026-genai-code-security/) | Vendor test of 80 tasks in four languages |
+| [Veracode, 2026 GenAI Code Security Report, July 2026](https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk) | Vendor report |
+
+Web sources were read in December 2026. When you use the figures, keep these limits in mind:
+
+- Faros AI and Veracode sell products related to their findings.
 - The review-queue curve is a mathematical model, and the cost example uses invented numbers. Both are labeled.
-- The gates, tiers, thresholds and rollout plan are recommendations, not research findings. Adjust them to your own context.
+- The gates, tiers, thresholds and rollout plan are this playbook's recommendations, not findings from these sources. Adjust them to your own context.
+
+### Not affiliated
+
+This is an independent project. It is not affiliated with, sponsored by or endorsed by any organization named here, including Google, The Register, Stack Overflow, Faros AI, METR, Veracode and Anthropic. Names and trademarks belong to their owners and are used only to identify sources and tools.
 
 ## Build it yourself
 
