@@ -1,5 +1,15 @@
 # The AI-native SDLC playbook
 
+[![License: MIT](https://img.shields.io/github/license/seyhunak/ai-native-sdlc-playbook?color=1F55D6)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/seyhunak/ai-native-sdlc-playbook?logo=github&color=1F55D6)](https://github.com/seyhunak/ai-native-sdlc-playbook/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/seyhunak/ai-native-sdlc-playbook?logo=github&color=1F55D6)](https://github.com/seyhunak/ai-native-sdlc-playbook/forks)
+[![Open issues](https://img.shields.io/github/issues/seyhunak/ai-native-sdlc-playbook?logo=github&color=1F55D6)](https://github.com/seyhunak/ai-native-sdlc-playbook/issues)
+[![Last commit](https://img.shields.io/github/last-commit/seyhunak/ai-native-sdlc-playbook?logo=github&color=1F55D6)](https://github.com/seyhunak/ai-native-sdlc-playbook/commits/main)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-1F55D6)](CONTRIBUTING.md)
+
+[![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Co-authored by Claude Opus 5.6](https://img.shields.io/badge/Co--authored_by-Claude_Opus_5.6-D97757?logo=anthropic&logoColor=white)](https://github.com/seyhunak/ai-native-sdlc-playbook/commits/main)
+
 A practical guide to running software delivery when agents do most of the execution and people own the decisions. It comes as a 17-page PDF and a 19-slide deck you can edit and present.
 
 **[Read the playbook (PDF)](AI-native-SDLC-playbook.pdf)** · **[Download the slide deck (PPTX)](https://github.com/seyhunak/ai-native-sdlc-playbook/raw/main/AI-native-SDLC-playbook.pptx)**
