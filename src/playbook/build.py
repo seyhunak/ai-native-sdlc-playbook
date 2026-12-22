@@ -430,7 +430,8 @@ page(f'''<h1 class="plain" id="src">Checklist and sources</h1>
 <div><h2>Before release</h2>{ck(['The approver is recorded','Rollback has been tried','Alerts cover the new behavior','Rollout stages match the tier'])}
 <h2>Every week</h2>{ck(['Sample tier 0 merges','Check review turnaround and queue length','Turn each incident into a test or rule','Fix the most repeated agent mistake','Review spend against surviving changes'])}</div></div>
 <h2>Sources</h2><ol class="src">'''+''.join(f'<li>{t}<br><a href="{u}">{u.replace("https://","").replace("www.","")}</a></li>' for t,u in src)+'''</ol>
-<p class="small">Web sources were read in December 2026. Faros AI and Veracode sell products related to their findings. The operating model, tiers, thresholds, templates and rollout plan are this playbook’s recommendations, not findings from these sources. Adjust them to your own context.</p>''','Checklist and sources')
+<p class="small">Web sources were read in December 2026. Faros AI and Veracode sell products related to their findings. The operating model, tiers, thresholds, templates and rollout plan are this playbook’s recommendations, not findings from these sources. Adjust them to your own context.</p>
+<p class="small"><b>Not affiliated.</b> This is an independent project. It is not affiliated with, sponsored by or endorsed by any organization named in it. Names and trademarks belong to their owners.</p>''','Checklist and sources')
 
 CSS=f'''
 @page{{size:210mm 297mm;margin:0}}*{{box-sizing:border-box}}
